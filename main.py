@@ -48,6 +48,14 @@ def notes_get_latest() -> str:
         lines = f.readlines()
     return lines[-1].strip() if lines else "No Notes Found"
 
+@mcp.resource("notes://oldest")
+def notes_get_oldest() -> str:
+    """Get the oldest note entry (AI Notes)"""
+    ensure_file()
+    with open(Notes_path, "r") as f:
+        lines = f.readlines()
+    return lines[0].strip() if lines else "No Notes Found"
+
 # --- MATH & GREETING SECTION ---
 
 @mcp.tool()
