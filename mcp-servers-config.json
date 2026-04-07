@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "main-orchestrator": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "C:\\Users\\heman\\Desktop\\Projects\\Custom-MCP",
+        "run",
+        "main.py"
+      ]
+    }
+  }
+}
